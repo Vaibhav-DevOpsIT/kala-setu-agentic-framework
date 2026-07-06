@@ -1,0 +1,18 @@
+{
+  "mcp_server_name": "kala-setu-local-bridge",
+  "version": "1.0.0",
+  "schema_version": "mcp-2026.03",
+  "tools": [
+    {
+      "name": "read_artwork_metadata",
+      "description": "Reads local artisan file metadata securely without cloud exposure",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "file_name": { "type": "string" }
+        },
+        "required": ["file_name"]
+      }
+    }
+  ]
+}
